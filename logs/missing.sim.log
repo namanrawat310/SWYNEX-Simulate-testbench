@@ -1,0 +1,5 @@
+﻿VCD info: dumpfile results/missing.vcd opened for output.
+CASE 1,0,1,1,x,x,x,PASS
+CASE 2,0,1,0,x,0,0,PASS
+SUMMARY total=2 pass=2 fail=0
+tb/tb_controller.v:37: $finish called at 20000 (1ps)

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: all 16 practice vectors,All 16 cases: observed output equals expected_output,16 of 16 matched (only case 8 gives output 1),PASS,logs/practice.sim.log and results/practice_waveform.png
+T02,Missing input: input_b empty (synthetic-missing.csv),S01 output is x (missing value not replaced by 0); S02 output is 0,S01 gave x; S02 gave 0; summary pass=2 fail=0,PASS,logs/missing.sim.log
+T03,Constraint violation: input_b=2 (synthetic-violation.csv),Input rejected before simulation with exit code 2,Converter printed CONSTRAINT VIOLATION for V01 and exit code was 2,PASS,results/violation_terminal.png

@@ -1,0 +1,19 @@
+﻿VCD info: dumpfile results/practice.vcd opened for output.
+CASE 1,0,0,0,0,0,0,PASS
+CASE 2,0,0,0,1,0,0,PASS
+CASE 3,0,0,1,0,0,0,PASS
+CASE 4,0,0,1,1,0,0,PASS
+CASE 5,0,1,0,0,0,0,PASS
+CASE 6,0,1,0,1,0,0,PASS
+CASE 7,0,1,1,0,0,0,PASS
+CASE 8,0,1,1,1,1,1,PASS
+CASE 9,1,0,0,0,0,0,PASS
+CASE 10,1,0,0,1,0,0,PASS
+CASE 11,1,0,1,0,0,0,PASS
+CASE 12,1,0,1,1,0,0,PASS
+CASE 13,1,1,0,0,0,0,PASS
+CASE 14,1,1,0,1,0,0,PASS
+CASE 15,1,1,1,0,0,0,PASS
+CASE 16,1,1,1,1,0,0,PASS
+SUMMARY total=16 pass=16 fail=0
+tb/tb_controller.v:37: $finish called at 160000 (1ps)

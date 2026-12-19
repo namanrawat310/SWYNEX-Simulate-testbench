@@ -1,0 +1,145 @@
+$date
+	Sat Dec 19 17:39:57 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_controller $end
+$var wire 1 ! out $end
+$var reg 1024 " dumpname [1023:0] $end
+$var reg 1 # enable $end
+$var reg 1 $ expected $end
+$var reg 1 % input_a $end
+$var reg 1 & input_b $end
+$var reg 1 ' reset $end
+$var reg 1024 ( tag [1023:0] $end
+$var reg 1024 ) vecfile [1023:0] $end
+$var integer 32 * fail_cnt [31:0] $end
+$var integer 32 + i [31:0] $end
+$var integer 32 , n [31:0] $end
+$var integer 32 - pass_cnt [31:0] $end
+$scope module dut $end
+$var wire 1 # enable $end
+$var wire 1 % input_a $end
+$var wire 1 & input_b $end
+$var wire 1 ! out $end
+$var wire 1 ' reset $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 -
+b10000 ,
+b0 +
+b0 *
+b111011001100101011000110111010001101111011100100111001100101111011100000111001001100001011000110111010001101001011000110110010100101110011011010110010101101101 )
+b111000001110010011000010110001101110100011010010110001101100101 (
+0'
+0&
+0%
+0$
+0#
+b111001001100101011100110111010101101100011101000111001100101111011100000111001001100001011000110111010001101001011000110110010100101110011101100110001101100100 "
+0!
+$end
+#5000
+b1 -
+#10000
+1&
+b1 +
+#15000
+b10 -
+#20000
+1%
+0&
+b10 +
+#25000
+b11 -
+#30000
+1&
+b11 +
+#35000
+b100 -
+#40000
+1#
+0%
+0&
+b100 +
+#45000
+b101 -
+#50000
+1&
+b101 +
+#55000
+b110 -
+#60000
+1%
+0&
+b110 +
+#65000
+b111 -
+#70000
+1!
+1&
+1$
+b111 +
+#75000
+b1000 -
+#80000
+0!
+1'
+0#
+0%
+0&
+0$
+b1000 +
+#85000
+b1001 -
+#90000
+1&
+b1001 +
+#95000
+b1010 -
+#100000
+1%
+0&
+b1010 +
+#105000
+b1011 -
+#110000
+1&
+b1011 +
+#115000
+b1100 -
+#120000
+1#
+0%
+0&
+b1100 +
+#125000
+b1101 -
+#130000
+1&
+b1101 +
+#135000
+b1110 -
+#140000
+1%
+0&
+b1110 +
+#145000
+b1111 -
+#150000
+1&
+b1111 +
+#155000
+b10000 -
+#160000
+b10000 +
